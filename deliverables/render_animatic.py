@@ -289,7 +289,11 @@ def render() -> None:
             "[vo][music]amix=inputs=2:duration=longest:dropout_transition=0:normalize=0,"
             "alimiter=limit=0.95[a]",
             "-map", "0:v:0", "-map", "[a]", "-t", "45",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+            "-vf", "scale=1920:1080:in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+            "-profile:v", "main", "-level:v", "4.0", "-pix_fmt", "yuv420p",
+            "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
             "-movflags", "+faststart", str(OUTPUT),
         ])
 

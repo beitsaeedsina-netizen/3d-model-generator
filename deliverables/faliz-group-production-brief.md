@@ -296,8 +296,9 @@
 
 ## فایل‌های تحویلی در این پوشه
 
-- `faliz-group-45s-concept-animatic.mp4` — انیماتیک ۴۵ ثانیه‌ای.
+- `faliz-group-45s-concept-animatic.mp4` — انیماتیک ۴۵ ثانیه‌ای با کُدگذاری سازگارتر با مرورگر (H.264 Main / yuv420p / BT.709، AAC).
+- `index.html` و `preview_server.py` — صفحهٔ پخش مرورگری و سرور محلی با پشتیبانی از Range/seek.
 - `audio/faliz-voiceover-en.mp3` — نریشن انگلیسیِ انتخاب‌شده.
-- `audio/faliz-voiceover-fa.srt` — زیرنویس فارسی اختیاری.
+- `audio/faliz-voiceover-fa.srt` و `audio/faliz-voiceover-fa.vtt` — زیرنویس فارسی اختیاری.
 - `assets/shot-01…07.jpg` — تصاویر مفهومیِ هر شات.
 - `render_animatic.py` — اسکریپت بازتولید انیماتیک (نیازمند Pillow، NumPy و FFmpeg/libx264).
